@@ -1,0 +1,12 @@
+requests
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+streamlit
+huggingface_hub
+tqdm
+joblib
+pytest
+jupyter
